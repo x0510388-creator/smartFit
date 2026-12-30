@@ -1,0 +1,10 @@
+.env
+zhiti.db
+zhiti.db-wal
+zhiti.db-shm
+uploads/*
+!uploads/.gitkeep
+logs/*
+!logs/.gitkeep
+backups/
+node_modules/

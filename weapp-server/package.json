@@ -1,0 +1,15 @@
+{
+  "name": "zhiti-weapp-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "智体私教小程序企业级本地后端（零第三方依赖）",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/api.test.cjs",
+    "backup": "node scripts/backup.cjs"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "智体私教",
+  "description": "体育赋能智慧平台 - 智能预约与AI运动助手",
+  "requestFramePermissions": ["camera"]
+}
